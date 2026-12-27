@@ -1,0 +1,5 @@
+- owner: Christoph
+  device: watchUltra4
+  age: '2026-10-05'
+  health:
+    '2026-12-27': 100
